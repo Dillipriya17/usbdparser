@@ -1,0 +1,5 @@
+C:\Users\Aswathy S\UsbPdParser\obj\Debug\net8.0\UsbPdParser.csproj.AssemblyReference.cache
+C:\Users\Aswathy S\UsbPdParser\obj\Debug\net8.0\UsbPdParser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aswathy S\UsbPdParser\obj\Debug\net8.0\UsbPdParser.AssemblyInfoInputs.cache
+C:\Users\Aswathy S\UsbPdParser\obj\Debug\net8.0\UsbPdParser.AssemblyInfo.cs
+C:\Users\Aswathy S\UsbPdParser\obj\Debug\net8.0\UsbPdParser.csproj.CoreCompileInputs.cache
